@@ -403,3 +403,15 @@ a:not(.btn) { color: var(--primary-blue); }
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
 }
+
+/* ---------- Legal pages (privacy, refunds, terms) ---------- */
+.legal .container { max-width: 800px; }
+.legal .h1.section-title { font-size: var(--fs-hero); line-height: 1.15; margin-bottom: 8px; }
+.legal .legal-date { color: var(--muted) !important; -webkit-text-fill-color: currentColor; font-size: var(--fs-small); margin: 0 0 8px; }
+.legal .h2.section-title { font-size: var(--fs-h3); margin: 44px 0 12px; padding-top: 24px; border-top: 1px solid var(--divider); }
+.legal .section-text { margin: 0 0 12px; }
+.legal .section-list { display: grid; gap: 18px; margin: 8px 0 0; }
+.legal .section-item { padding-left: 16px; border-left: 3px solid color-mix(in srgb, var(--primary-blue) 45%, transparent); }
+.legal .h3.section-subtitle { font-size: var(--fs-body); font-weight: 600; margin: 0 0 4px; }
+.legal .section-item .section-text { margin: 0; }
+.legal .section-text a { text-decoration: underline; text-underline-offset: 2px; }
