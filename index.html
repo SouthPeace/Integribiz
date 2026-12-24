@@ -1,60 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Meta -->
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>IntegriBiz — Learn. Organize. Collaborate.</title>
-  <meta name="description" content="IntegriBiz helps SMEs learn standards, organize evidence, and collaborate with auditors—so you’re audit-ready without the complexity." />
-  <meta name="color-scheme" content="light dark" />
-  <meta name="theme-color" content="#38BDF8" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="IntegriBiz — Learn. Organize. Collaborate.">
-  <meta property="og:description" content="The ISO readiness workspace for SMEs: simple learning, organized documents, and expert collaboration.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IntegriBiz | Compliance software and support for South African businesses</title>
+  <meta name="description" content="IntegriBiz builds and runs compliance tools for South African businesses and the professionals who serve them. kepttrue is our first.">
+  <link rel="canonical" href="https://integribiz.com/">
+  <meta name="theme-color" content="#1A3543">
+  <meta property="og:site_name" content="IntegriBiz">
+  <meta property="og:title" content="IntegriBiz | Compliance software and support for South African businesses">
+  <meta property="og:description" content="IntegriBiz builds and runs compliance tools for South African businesses and the professionals who serve them. kepttrue is our first.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://integribiz.com/">
-  <meta property="og:image" content="./assets/images/Screenshot 2024-07-20 173441.png">
-
-  <!-- Favicons / PWA -->
+  <meta property="og:image" content="https://integribiz.com/assets/integribiz_brand_icons/integribiz_app_icon.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="alternate icon" type="image/x-icon" href="/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-
-  <!-- Fonts: Poppins + Roboto (reverted) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="./assets/css/style.css" />
-
-  <!-- Structured Data -->
+  <link rel="alternate icon" type="image/x-icon" href="/assets/integribiz_brand_icons/integribiz_favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "Organization",
     "name": "IntegriBiz",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web, Android",
-    "description": "ISO readiness workspace for SMEs: learn standards, organize evidence, collaborate with auditors.",
-    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ZAR"},
-    "publisher": {"@type": "Organization","name": "IntegriBiz"}
+    "url": "https://integribiz.com/",
+    "logo": "https://integribiz.com/assets/integribiz_brand_icons/integribiz_app_icon.png",
+    "email": "hello@integribiz.com",
+    "description": "Software and support for the compliance work South African businesses are asked to prove."
   }
   </script>
-
-  <style>
-    ul, ol {
-  margin: 0;
-  padding-left: 0;
-  list-style: none;
-}
-  </style>
 </head>
 <body id="top">
-  <!-- Brand SVG sprite (abacus mark — navy + sky via CSS) -->
   <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
     <symbol id="ib-mark" viewBox="0 0 512 512">
       <circle cx="256" cy="256" r="216" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/>
@@ -68,492 +45,165 @@
     </symbol>
   </svg>
 
-  <!-- Header -->
   <header class="header" data-header>
     <div class="container">
-      <a href="#top" class="logo" aria-label="IntegriBiz">
+      <a href="index.html" class="logo" aria-label="IntegriBiz home">
         <svg class="ib-logo-mark" width="28" height="28" aria-hidden="true"><use href="#ib-mark"></use></svg>
         <span class="ib-word">IntegriBiz</span>
       </a>
-
-      <nav class="navbar" data-navbar>
-        <div class="navbar-list container">
-          <a href="#home" class="navbar-link active" aria-current="page" data-nav-link>Home</a>
-          <a href="#solutions" class="navbar-link" data-nav-link>Solutions</a>
-          <a href="#how-it-works" class="navbar-link" data-nav-link>How it Works</a>
-          <a href="#pricing" class="navbar-link" data-nav-link>Pricing</a>
-          <a href="#auditors" class="navbar-link" data-nav-link>For Auditors</a>
-          <a href="#support" class="navbar-link" data-nav-link>Support</a>
-          <a href="https://integribiz-561d8.web.app/" class="btn btn-primary" target="_blank" rel="noopener">Start Free</a>
+      <nav class="navbar" data-navbar aria-label="Main">
+        <div class="navbar-list">
+          <a href="index.html#tools" class="navbar-link" data-nav-link>Our tools</a>
+          <a href="index.html#how-we-work" class="navbar-link" data-nav-link>How we work</a>
+          <a href="about.html" class="navbar-link" data-nav-link>About</a>
+          <a href="index.html#contact" class="navbar-link" data-nav-link>Contact</a>
         </div>
       </nav>
-
-      <button class="nav-toggle-btn" aria-label="toggle menu" data-nav-toggler>
+      <button class="nav-toggle-btn" aria-label="Open menu" data-nav-toggler>
         <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
       </button>
     </div>
   </header>
 
   <main>
-    <article>
-
-      <!-- HERO -->
-      <section class="section hero" id="home" aria-label="hero">
-        <div class="container">
-          <div class="hero-content">
-            <h1 class="h1 hero-title">Learn. Organize. Collaborate.</h1>
-            <p class="section-text">The ISO readiness workspace for SMEs. Get plain-English guidance, keep your evidence in one place, and work with trusted auditors — without enterprise-level complexity.</p>
-            <p class="section-text">Supported today: ISO 9001, 14001, 45001, 27001 — with more on the way.</p>
-
-            <!-- HERO buttons -->
-<div class="btn-list">
-  <a href="https://integribiz-561d8.web.app/"
-     class="btn btn-primary"
-     target="_blank"
-     rel="noopener">
-    Start Free (SME)
-  </a>
-
-  <a href="#auditors" class="btn btn-secondary">
-    Join as Auditor
-  </a>
-
-  <div>
-    <a href="https://play.google.com/store/apps/details?id=com.integribiz.newcomplyiso"
-       class="btn-item-link"
-       aria-label="Download on Google Play">
-      <img src="./assets/images/play-store.png"
-           width="185"
-           height="69"
-           alt="Get it on Google Play"
-           class="img"
-           decoding="async"
-           loading="lazy">
-    </a>
-  </div>
-</div>
-
-          </div>
-
-          <figure class="hero-banner">
-            <img src="./assets/images/Screenshot 2024-07-20 173441.png"
-                 width="769"
-                 height="804"
-                 alt="IntegriBiz product preview"
-                 class="w-100"
-                 decoding="async"
-                 loading="lazy">
-          </figure>
+    <section class="section hero company" id="home" aria-labelledby="home-title">
+      <div class="container">
+        <p class="eyebrow">IntegriBiz</p>
+        <h1 class="h1 hero-title" id="home-title">Software and support for the compliance work South African businesses are asked to prove.</h1>
+        <p class="section-text">We build tools that turn a standard into daily work and leave a record anyone can check, and we help the businesses, consultants and programmes that use them to set them up and run them. kepttrue is our first.</p>
+        <div class="btn-list">
+          <a href="https://kepttrue.app" class="btn btn-primary">Visit kepttrue</a>
+          <a href="#contact" class="btn btn-ghost">Talk to us</a>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- SOLUTIONS -->
-      <section class="section features" id="solutions" aria-label="solutions">
-        <div class="container">
-          <h2 class="h2 section-title">Everything you need to get audit-ready</h2>
-          <div class="features-list">
-
-            <div class="features-item">
-              <div class="features-card">
-                <div class="card-icon">
-                  <ion-icon name="school-outline" aria-hidden="true"></ion-icon>
-                </div>
-                <h3 class="h3 card-title">Learn the standards</h3>
-                <p class="card-text">
-                  Clause-by-clause explainers in simple language with examples, checklists,
-                  and what each step means for your business.
-                </p>
-              </div>
-            </div>
-
-            <div class="features-item">
-              <div class="features-card">
-                <div class="card-icon">
-                  <ion-icon name="document-outline" aria-hidden="true"></ion-icon>
-                </div>
-                <h3 class="h3 card-title">Organize evidence &amp; documents</h3>
-                <p class="card-text">
-                  Upload securely, version files, and link evidence to clauses. Keep a clear
-                  audit trail and connect Google Drive when you need it.
-                </p>
-              </div>
-            </div>
-
-            <div class="features-item">
-              <div class="features-card">
-                <div class="card-icon">
-                  <ion-icon name="people-outline" aria-hidden="true"></ion-icon>
-                </div>
-                <h3 class="h3 card-title">Work with your team — and experts</h3>
-                <p class="card-text">
-                  Assign owners and due dates, discuss in context, and get quotes from verified
-                  auditors and helpers using escrow for safe delivery.
-                </p>
-              </div>
-            </div>
-
+    <section class="section tools" id="tools" aria-labelledby="tools-title">
+      <div class="container">
+        <h2 class="h2 section-title" id="tools-title">Our tools</h2>
+        <article class="tool-card">
+          <div class="tool-main">
+            <p class="eyebrow">Our first tool</p>
+            <h3 class="tool-name">kepttrue</h3>
+            <p class="section-text">Compliance software that turns a standard into daily work, captures the evidence as the work happens, and ends in a judgement signed by somebody independent, which anybody can then verify.</p>
+            <p class="section-text">Use it on the kepttrue network, or as your own white-label instance.</p>
+            <a href="https://kepttrue.app" class="btn btn-primary">Go to kepttrue.app <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a>
           </div>
-        </div>
-      </section>
-
-      <!-- HOW IT WORKS -->
-      <section class="section about" id="how-it-works" aria-label="how it works">
-        <div class="container">
-          <figure class="about-banner">
-            <img src="./assets/images/Screenshot 2024-07-20 182342.png"
-                 width="1262"
-                 height="1357"
-                 loading="lazy"
-                 alt="Workflow illustration"
-                 class="w-100"
-                 decoding="async">
-          </figure>
-
-          <div class="about-content">
-            <p class="section-subtitle">Simple, guided steps</p>
-            <h2 class="h2 section-title">From idea to certification-ready</h2>
-
-            <div class="about-list">
-
-              <div class="about-item">
-                <div class="item-icon">
-                  <ion-icon name="list-outline" aria-hidden="true"></ion-icon>
-                </div>
-                <div>
-                  <h3 class="h3 item-title">Choose your standard</h3>
-                  <p class="item-text">
-                    Start with ISO 9001/14001/45001/27001. Follow checklists that show exactly
-                    what to collect and why it matters.
-                  </p>
-                </div>
-              </div>
-
-              <div class="about-item">
-                <div class="item-icon">
-                  <ion-icon name="cloud-upload-outline" aria-hidden="true"></ion-icon>
-                </div>
-                <div>
-                  <h3 class="h3 item-title">Centralize your evidence</h3>
-                  <p class="item-text">
-                    Store or link files, tag them to clauses, and keep version history and
-                    validation in one place.
-                  </p>
-                </div>
-              </div>
-
-              <div class="about-item">
-                <div class="item-icon">
-                  <ion-icon name="chatbubbles-outline" aria-hidden="true"></ion-icon>
-                </div>
-                <div>
-                  <h3 class="h3 item-title">Collaborate in context</h3>
-                  <p class="item-text">
-                    Loop in teammates, assign tasks, and capture discussions next to the work.
-                  </p>
-                </div>
-              </div>
-
-              <div class="about-item">
-                <div class="item-icon">
-                  <ion-icon name="checkbox-outline" aria-hidden="true"></ion-icon>
-                </div>
-                <div>
-                  <h3 class="h3 item-title">Get expert reviews</h3>
-                  <p class="item-text">
-                    Request reviews or quotes from vetted auditors/helpers and pay through escrow
-                    for trusted delivery.
-                  </p>
-                </div>
-              </div>
-
-            </div>
-
-            <a href="https://integribiz-561d8.web.app/"
-               class="btn btn-secondary"
-               target="_blank"
-               rel="noopener">
-              Start free
-            </a>
+          <div class="tool-side">
+            <p class="tool-side-title">Who it&rsquo;s for</p>
+            <ul class="chips">
+              <li>Consultants &amp; practices</li>
+              <li>The businesses they serve</li>
+              <li>Programmes &amp; ESD</li>
+              <li>Assessors &amp; specialists</li>
+            </ul>
           </div>
-        </div>
-      </section>
+        </article>
+      </div>
+    </section>
 
-      <!-- WHO IT'S FOR -->
-      <section class="section audience" id="audience" aria-label="who it's for">
-        <div class="container">
-          <h2 class="h2 section-title" style="color: #fff">Who IntegriBiz is for</h2>
+    <section class="section how" id="how-we-work" aria-labelledby="how-title">
+      <div class="container">
+        <h2 class="h2 section-title" id="how-title">How we work</h2>
+        <ul class="how-grid">
+          <li class="how-item">
+            <span class="how-icon"><ion-icon name="construct-outline" aria-hidden="true"></ion-icon></span>
+            <h3 class="h3">Help comes with the tool</h3>
+            <p class="section-text">Each tool comes with help to set it up and use it, agreed with you rather than left to a help centre.</p>
+          </li>
+          <li class="how-item">
+            <span class="how-icon"><ion-icon name="color-palette-outline" aria-hidden="true"></ion-icon></span>
+            <h3 class="h3">Your brand, your instance</h3>
+            <p class="section-text">Run a tool under your own name, on a private instance that holds only your clients and your people.</p>
+          </li>
+          <li class="how-item">
+            <span class="how-icon"><ion-icon name="location-outline" aria-hidden="true"></ion-icon></span>
+            <h3 class="h3">Built in South Africa</h3>
+            <p class="section-text">For the standards, programmes and buyers South African businesses actually answer to.</p>
+          </li>
+          <li class="how-item">
+            <span class="how-icon"><ion-icon name="chatbubble-ellipses-outline" aria-hidden="true"></ion-icon></span>
+            <h3 class="h3">Plain language</h3>
+            <p class="section-text">Our tools and our documents say what they mean, without the jargon.</p>
+          </li>
+          <li class="how-item">
+            <span class="how-icon"><ion-icon name="download-outline" aria-hidden="true"></ion-icon></span>
+            <h3 class="h3">Your data stays yours</h3>
+            <p class="section-text">What you put in can be exported. You never have to stay to keep your own records.</p>
+          </li>
+          <li class="how-item">
+            <span class="how-icon"><ion-icon name="checkmark-done-outline" aria-hidden="true"></ion-icon></span>
+            <h3 class="h3">Honest about what isn’t built</h3>
+            <p class="section-text">We say what a tool does today, and we don’t sell features that don’t exist yet.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-          <div class="audience-list">
-            <div class="audience-item">
-              <div class="audience-icon">
-                <ion-icon name="business-outline" aria-hidden="true"></ion-icon>
-              </div>
-              <div>
-                <h3 class="h3 audience-title">SMEs &amp; mid-market teams</h3>
-                <p class="audience-text">
-                  Operations, quality, and compliance managers who need a practical way to get
-                  audit-ready without enterprise budgets.
-                </p>
-              </div>
-            </div>
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="container narrow">
+        <h2 class="h2 section-title" id="story-title">Built twice</h2>
+        <p class="section-text">IntegriBiz began as an ISO readiness workspace for small businesses: checklists to learn a standard, one place to keep the evidence, and a marketplace for auditors. Using it showed us that a tidy folder of evidence isn&rsquo;t what a buyer or a regulator needs. They need to know the work was done, and that somebody independent checked it. kepttrue is what we built from that lesson, and it has taken the first app&rsquo;s place.</p>
+        <p class="section-text"><a href="about.html" class="text-link">Read the longer story <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></p>
+      </div>
+    </section>
 
-            <div class="audience-item">
-              <div class="audience-icon">
-                <ion-icon name="people-outline" aria-hidden="true"></ion-icon>
-              </div>
-              <div>
-                <h3 class="h3 audience-title">Consultants &amp; auditors</h3>
-                <p class="audience-text">
-                  Grow your pipeline, work inside client workspaces, and get paid via secure escrow.
-                </p>
-              </div>
-            </div>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <h2 class="h2 section-title" id="contact-title">Talk to us</h2>
+            <p class="section-text">Tell us what you&rsquo;re being asked to prove, or what you&rsquo;d like to run under your own name. The first conversation is about your situation, not a demo script.</p>
           </div>
-
-          <div class="industries" style="margin-top:16px">
-            <h3 class="h3 industries-title" style="color: #fff">Great fit for</h3>
-            <p class="industries-text" style="color: #fff">
-              Manufacturing, construction, logistics, oil &amp; gas, healthcare, IT services —
-              and any team pursuing ISO certification.
-            </p>
-          </div>
+          <ul class="contact-list">
+            <li><ion-icon name="mail-outline" aria-hidden="true"></ion-icon><a href="mailto:hello@integribiz.com">hello@integribiz.com</a></li>
+          </ul>
         </div>
-      </section>
-
-      <!-- OUR VISION (uses app gradient styling) -->
-      <section class="section app" id="vision" aria-label="our vision">
-        <div class="container">
-          <p class="section-subtitle">Our Vision</p>
-          <h2 class="h2 section-title">A level playing field</h2>
-          <p class="section-text">
-            Every SME should have access to enterprise-grade tools for governance, audit readiness,
-            and collaboration — so they can compete in global markets with confidence.
-          </p>
-        </div>
-      </section>
-
-      <!-- SECURITY & RELIABILITY -->
-      <section class="section security-support" id="security" aria-label="security">
-        <div class="container">
-          <h2 class="h2 section-title" style="color: #fff">Security &amp; reliability</h2>
-          <div class="security-support-list">
-            <div class="security-support-item">
-              <h3 class="h3 security-support-title" style="color: #fff">Data protection</h3>
-              <p class="security-support-text">
-                Role-based access, audit trails, version history, and export options.
-                Your evidence stays organized and secure.
-              </p>
-            </div>
-            <div class="security-support-item">
-              <h3 class="h3 security-support-title" style="color: #fff">Cloud integrations</h3>
-              <p class="security-support-text">
-                Connect Google Drive to keep files in sync and link evidence directly to clauses.
-              </p>
-            </div>
-            <div class="security-support-item">
-              <h3 class="h3 security-support-title" style="color: #fff">Responsive support</h3>
-              <p class="security-support-text">
-                Onboarding help, imports, and best-practice guidance from a team that understands SMEs.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- FOR AUDITORS / MARKETPLACE -->
-      <section class="section business-vendor-balance theme-dark" id="auditors" aria-label="for auditors">
-        <div class="container">
-          <h2 class="h2 section-title">For auditors &amp; helpers</h2>
-          <p class="section-text">
-            Join the marketplace to meet SMEs who are already organized and ready to work —
-            with scope, evidence, and timelines in one place.
-          </p>
-
-          <div class="about-list">
-
-            <div class="about-item">
-              <div class="item-icon">
-                <ion-icon name="briefcase-outline" aria-hidden="true"></ion-icon>
-              </div>
-              <div>
-                <h3 class="h3 item-title">Qualified leads</h3>
-                <p class="item-text">
-                  Clients share clause-mapped evidence and scoped needs so you can quote
-                  quickly and accurately.
-                </p>
-              </div>
-            </div>
-
-            <div class="about-item">
-              <div class="item-icon">
-                <ion-icon name="card-outline" aria-hidden="true"></ion-icon>
-              </div>
-              <div>
-                <h3 class="h3 item-title">Escrow &amp; payouts</h3>
-                <p class="item-text">
-                  Work confidently with milestone-based releases and clear deliverables.
-                </p>
-              </div>
-            </div>
-
-            <div class="about-item">
-              <div class="item-icon">
-                <ion-icon name="speedometer-outline" aria-hidden="true"></ion-icon>
-              </div>
-              <div>
-                <h3 class="h3 item-title">Work in context</h3>
-                <p class="item-text">
-                  Review docs, add comments, and assign tasks right where the client is working.
-                </p>
-              </div>
-            </div>
-
-          </div>
-
-          <a href="https://integribiz-561d8.web.app/"
-             class="btn btn-primary"
-             target="_blank"
-             rel="noopener">
-            Create auditor profile
-          </a>
-        </div>
-      </section>
-
-      <!-- PRICING -->
-      <section class="section pricing tint-green" id="pricing" aria-label="pricing">
-        <div class="container">
-          <h2 class="h2 section-title">Simple, transparent pricing</h2>
-          <div class="pricing-plans">
-            <div class="pricing-plan">
-              <h3 class="h3 pricing-title">Free Trial — 5 days</h3>
-              <p class="pricing-text">
-                Full access to learning checklists, document management, and collaboration.
-                Includes basic support and up to 10&nbsp;GB storage.
-              </p>
-            </div>
-            <div class="pricing-plan featured">
-              <h3 class="h3 pricing-title">SME Plan — ZAR&nbsp;300 / month</h3>
-              <p class="pricing-text">
-                Everything in Free, plus priority support, more storage (20&nbsp;GB),
-                and access to the auditor marketplace.
-              </p>
-            </div>
-            <div class="pricing-plan">
-              <h3 class="h3 pricing-title">Auditor Profile — Beta</h3>
-              <p class="pricing-text">
-                List services, receive opportunities, quote in-platform, and use escrow.
-                Limited-time beta pricing.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- APP -->
-      <section class="section app" aria-label="app" id="app">
-        <div class="container">
-          <div class="app-content">
-            <p class="section-subtitle">Mobile companion</p>
-            <h2 class="h2 section-title">Stay audit-ready on the go</h2>
-            <p class="section-text">
-              Capture photos, upload evidence, and check tasks from your phone.
-            </p>
-            <a href="https://play.google.com/store/apps/details?id=com.integribiz.newcomplyiso"
-               class="btn btn-secondary">
-              Get the Android app
-            </a>
-          </div>
-        </div>
-      </section>
-
-    </article>
+        <p class="section-text aside">Used the first IntegriBiz app? <a href="first-app.html">Here&rsquo;s what has changed</a>.</p>
+      </div>
+    </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="section footer-top">
-      <div class="container">
-        <div class="footer-brand">
-          <a href="#top" class="logo" aria-label="IntegriBiz">
-            <svg class="ib-logo-mark" width="28" height="28" aria-hidden="true">
-              <use href="#ib-mark"></use>
-            </svg>
-            <span class="ib-word" style="color: #fff">IntegriBiz</span>
-          </a>
-          <p class="section-text" style="color: #fff">
-            IntegriBiz helps SMEs and auditors collaborate to achieve ISO certification readiness with integrity.
-          </p>
-
-          <div class="social-list">
-            <a href="#" class="social-link" aria-label="Facebook">
-              <ion-icon name="logo-facebook"></ion-icon>
-            </a>
-            <a href="#" class="social-link" aria-label="Twitter">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-            <a href="#" class="social-link" aria-label="Google">
-              <ion-icon name="logo-google"></ion-icon>
-            </a>
-            <a href="#" class="social-link" aria-label="LinkedIn">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </div>
-        </div>
-
-        <div class="footer-list">
-          <p class="footer-list-title" style="color: #fff">Company</p>
-          <a href="#how-it-works" class="footer-link" style="color: #fff">How it Works</a>
-          <a href="#pricing" class="footer-link" style="color: #fff">Pricing</a>
-          <a href="#auditors" class="footer-link" style="color: #fff">For Auditors</a>
-          <a href="#vision" class="footer-link" style="color: #fff">Vision</a>
-        </div>
-
-        <div class="footer-list">
-          <p class="footer-list-title" style="color: #fff">Resources</p>
-          <a href="ppolicy.html" class="footer-link" style="color: #fff">Privacy Policy</a>
-          <a href="refund.html" class="footer-link" style="color: #fff">Refund &amp; Cancellation</a>
-          <a href="terms.html" class="footer-link" style="color: #fff">Terms of Service</a>
-          <a href="https://integribiz-561d8.web.app/" class="footer-link" target="_blank" rel="noopener">Web App</a>
-        </div>
-
-        <div class="footer-list">
-          <p class="footer-list-title" id="support" style="color: #fff">Get in touch</p>
-
-          <div class="footer-item">
-            <ion-icon name="call-outline" aria-hidden="true" style="color: #fff"></ion-icon>
-            <a href="tel:+27681718971" class="item-link" style="color: #fff">
-              +27&nbsp;68&nbsp;171&nbsp;8971
-            </a>
-          </div>
-
-          <div class="footer-item">
-            <ion-icon name="mail-outline" aria-hidden="true" style="color: #fff"></ion-icon>
-            <a href="mailto:support@integribiz.com" class="item-link" style="color: #fff">
-              support@integribiz.com
-            </a>
-          </div>
-        </div>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="IntegriBiz home">
+          <svg class="ib-logo-mark" width="28" height="28" aria-hidden="true"><use href="#ib-mark"></use></svg>
+          <span class="ib-word">IntegriBiz</span>
+        </a>
+        <p>Software and support for the compliance work South African businesses are asked to prove.</p>
+      </div>
+      <div>
+        <p class="footer-title">Company</p>
+        <a href="index.html#tools">Our tools</a>
+        <a href="index.html#how-we-work">How we work</a>
+        <a href="about.html">About</a>
+        <a href="first-app.html">Used the first IntegriBiz app?</a>
+      </div>
+      <div>
+        <p class="footer-title">Legal</p>
+        <a href="legal.html">Legal notice</a>
+        <a href="ppolicy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund.html">Refund &amp; Cancellation</a>
+      </div>
+      <div>
+        <p class="footer-title">Get in touch</p>
+        <a href="mailto:hello@integribiz.com">hello@integribiz.com</a>
+        <a href="https://kepttrue.app">kepttrue.app</a>
       </div>
     </div>
-
-    <div class="footer-bottom">
-      <div class="container">
-        <p class="copyright">
-          &copy; 2024 All rights reserved by
-          <a href="#" class="copyright-link" style="color: #fff">IntegriBiz</a>.
-        </p>
-      </div>
+    <div class="container footer-bottom-line">
+      <p>&copy; 2026 IntegriBiz. All rights reserved.</p>
     </div>
   </footer>
 
-  <!-- Back to top -->
-  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+  <a href="#top" class="back-top-btn" aria-label="Back to top" data-back-top-btn>
     <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
   </a>
 
-  <!-- Scripts -->
   <script src="./assets/js/script.js" defer></script>
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js" defer></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js" defer></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 </body>
 </html>
